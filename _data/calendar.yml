@@ -323,5 +323,8 @@
     event: ELECTIVE FINAL EXAM
     title: 9–11am @ COA 130
     note: For those who did not complete the course project
+    due:
+      - name: Post-course survey
+        url: https://docs.google.com/forms/d/e/1FAIpQLSccs300fCDt41KB7_H6F1AyZdWcf_0-uUraGoIh-5xSrpwc1g/viewform?usp=dialog
   fri:
     date: Dec 11
