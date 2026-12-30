@@ -36,11 +36,12 @@ seo:
 
 ## Discussion Sections
 
-All sections meet on **Fridays @ <a href="https://maps.app.goo.gl/63CmTsb4SY2KBnh88" target="_blank" rel="noopener">RWAC 0103 &#x2197;</a>**.
+All sections meet on **Mondays**.
 
-* **F, 3-3:50pm** ([Jiesen](mailto:jiz147@ucsd.edu) + [Natalia](mailto:navanni@ucsd.edu))
-* **F, 4-4:50pm** ([Zhicheng](mailto:zhh082@ucsd.edu) + [Jerry](mailto:juying@ucsd.edu))
-* **F, 5-5:50pm** ([Tanvi](mailto:tvidyala@ucsd.edu) + [Cissy](mailto:ciyao@ucsd.edu))
+* **11-11:50am** @ Solis 109 · TA: TBD
+* **12-12:50pm** @ Solis 109 · TA: TBD
+* **3-3:50pm** @ Solis 110 · TA: TBD
+* **4-4:50pm** @ Solis 110 · TA: TBD
 
 </div>
 <div markdown="1">

@@ -12,9 +12,9 @@
           <th scope="col" class="cal-band-head"><span aria-hidden="true">🗓️</span></th>
           <th scope="col" class="cal-week-head">Week</th>
           <th scope="col" class="cal-topic-head">Topic / ISLP Reading</th>
-          <th scope="col">Mon <span class="cal-kind cal-kind-lec">Lecture</span></th>
+          <th scope="col">Mon <span class="cal-kind cal-kind-lec">Lecture</span> &amp; <span class="cal-kind cal-kind-sec">Section</span></th>
           <th scope="col">Wed <span class="cal-kind cal-kind-lec">Lecture</span></th>
-          <th scope="col">Fri <span class="cal-kind cal-kind-lec">Lecture</span> &amp; <span class="cal-kind cal-kind-sec">Section</span></th>
+          <th scope="col">Fri <span class="cal-kind cal-kind-lec">Lecture</span></th>
         </tr>
       </thead>
       <tbody>
@@ -84,7 +84,7 @@
               {%- endif %}
             </div>
             {%- endif -%}
-            {%- if key == 'fri' and day.section %}
+            {%- if day.section %}
               {%- assign sec = day.section | downcase -%}
               {%- if sec contains 'no section' %}
             <div class="cal-slot cal-sectionslot cal-nosection">
@@ -104,5 +104,5 @@
       </tbody>
     </table>
   </div>
-  <p class="cal-foot">All assignments are due by <strong>11:59pm PT</strong>. Assignment names link to where you submit them.<br><strong>*</strong> indicates a group submission.</p>
+  <p class="cal-foot">All assignments are due by <strong>11:59pm PT</strong>. Assignment names link to where you submit them.<br><strong>**</strong> indicates a group submission.</p>
 </div>

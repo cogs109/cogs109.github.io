@@ -8,7 +8,7 @@
 #    month    only on the first week of a new month; draws the coloured band
 #    topic    the "Topic / ISLP Reading" cell (markdown, use | for line breaks)
 #    mon / wed / fri
-#      date     e.g. "Sept 28"
+#      date     e.g. "Jan 4"
 #      lec      e.g. "Lec 1"  (omit for exams, holidays, etc.)
 #      title    what the class covers
 #      event    big red text instead of a lecture, e.g. "EXAM 1"
@@ -25,72 +25,51 @@
 #               Without a url, the link is looked up in `submit:` in
 #               _config.yml -- first the whole name, then its first word
 #               ("Quiz 1" -> submit.Quiz), then submit.default.
-#      section  (fri only) what happens in discussion section
+#      section  what happens in discussion section (shown under that day)
 # ─────────────────────────────────────────────────────────────────────────────
 
-- week: 0
-  month: Sept
-  topic: '[Ch 1](https://www.statlearning.com/)'
-  fri:
-    date: Sept 25
-    title: '<a href="https://drive.google.com/file/d/1qsktZoDbwETIbDDrhcm97M2ZG08pcUPx/view?usp=drive_link" target="_blank" rel="noopener">Course intro &#x2197;</a><span class="cal-link"><a href="https://docs.google.com/document/d/1SedBxPlvlJkJ8NJwnbnwFijgt_QDrioI8De0SNpFYc0/edit?tab=t.0#heading=h.f8q7c2l3wn93" target="_blank" rel="noopener">Webclicker 101 &#x2197;</a></span>'
-    section: No section this week
-
 - week: 1
+  month: Jan
   topic: |
     **Intro**
-    [Ch 2.1–2.2](https://www.statlearning.com/)
+    [Ch 1](https://www.statlearning.com/), [Ch 2.1–2.2](https://www.statlearning.com/)
 
     _[Lab: Ch 2.3](https://intro-stat-learning.github.io/ISLP/labs/Ch02-statlearn-lab.html)_
   mon:
-    date: Sept 28
+    date: Jan 4
     lec: Lec 1
-    title: '<a href="https://drive.google.com/file/d/1WCyfMc13KXvn1z1LZ8SUHGimqgN4cxms/view?usp=drive_link" target="_blank" rel="noopener">What is statistical learning? Prediction vs. inference &#x2197;</a>'
-    due: 
-      - name: Pre-course survey
-        url: https://docs.google.com/forms/d/e/1FAIpQLSd-cEbyVAP_mPQEnLrdn-fcslL_hM7CghkWDU5k4O7VAmjjdg/viewform?usp=dialog
-      - name: Syllabus quiz
-        url: https://canvas.ucsd.edu/courses/78581/quizzes/269564
-    released:
-      - name: Homework 1
-        url: https://docs.google.com/document/d/1g4j_xvJ0f5A_T_zM2qoIdGh-uzc-241MWuxnB6gQtTM/edit?tab=t.0
+    title: "Course intro"
+    section: "No section this week"
   wed:
-    date: Sept 30
+    date: Jan 6
     lec: Lec 2
-    title: '<a href="https://drive.google.com/file/d/147RskN2fTub99HPxrRn6QR5TuQbNepPV/view?usp=drive_link" target="_blank" rel="noopener">Assessing model accuracy: the bias-variance trade-off &#x2197;</a>'
+    title: "What is statistical learning? Prediction vs. inference"
   fri:
-    date: Oct 2
+    date: Jan 8
     lec: Lec 3
-    title: '<a href="https://drive.google.com/file/d/1yB7-bQlUV9JW7IGJjC1pBd7NnmJI9G49/view?usp=drive_link" target="_blank" rel="noopener">Question-driven exploratory data analysis &#x2197;</a>'
-    section: 'Meet your TAs<br>Establish expectations<br>Week 1 review<span class="cal-link"><a href="https://docs.google.com/presentation/d/1S44Z57Or6HpTVdu8Mu6GTvDAhBhIXcYj_oVgH9buLOM/edit?usp=sharing" target="_blank" rel="noopener">3pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/1HxCBEkaTMj2QZoRwJsYb8MfUYGUDhUcsti-cWyDjog0/edit?usp=sharing" target="_blank" rel="noopener">4pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/1diaoU7bw-2HDvSw0EtVGf6o4bvYdQKg4gOT01lqIOqs/edit?usp=sharing" target="_blank" rel="noopener">5pm slides &#x2197;</a></span>'
+    title: "Assessing model accuracy: the bias-variance trade-off"
+    due: [Pre-course survey, Syllabus quiz]
 
 - week: 2
-  month: Oct
   topic: |
     **Regression**
     [Ch 3.1–3.2](https://www.statlearning.com/)
 
     _[Lab: Ch 3.6](https://intro-stat-learning.github.io/ISLP/labs/Ch03-linreg-lab.html)_
   mon:
-    date: Oct 5
+    date: Jan 11
     lec: Lec 4
-    title: '<a href="https://drive.google.com/file/d/1HV0RjOWUMuuKdF5i5g1kqXNV0r3U8PR_/view?usp=drive_link" target="_blank" rel="noopener">Simple linear regression &#x2197;</a>'
+    title: "Question-driven exploratory data analysis"
     due: [Quiz 1, Homework 1]
-    released:
-      - name: Homework 2
-        url: https://docs.google.com/document/d/1bN4ExGc29p-eFBA3lfkiXagL18sDMRxrRzhD87QVXi4/edit?usp=sharing
+    section: "Meet your TAs<br>Establish expectations<br>Week 1 review"
   wed:
-    date: Oct 7
+    date: Jan 13
     lec: Lec 5
-    title: '<a href="https://drive.google.com/file/d/1UgT5SdUhTOWjtKfEGub2reXgoF1jSX_o/view?usp=drive_link" target="_blank" rel="noopener">Multiple linear regression &#x2197;</a>'
+    title: "Simple linear regression"
   fri:
-    date: Oct 9
+    date: Jan 15
     lec: Lec 6
-    title: '<a href="https://drive.google.com/file/d/1E3AlgqqnbFoVVD-oLH5In19GP-DuVc4d/view?usp=drive_link" target="_blank" rel="noopener">Qualitative variables in regression &#x2197;</a>'
-    released:
-      - name: Group project survey
-        url: https://forms.gle/Yemqx2fNsJJuz9NW9
-    section: 'Week 2 review<span class="cal-link"><a href="https://docs.google.com/presentation/d/1k1pF4VwreDEmt3HiKrhR_EmEdS9u7PLC65tZlRvTkg4/edit?usp=drive_link" target="_blank" rel="noopener">3pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/1SD3pAvFkRHZvq_AV2HGnOOUGP1ftKh8E8efhbl8N3Hg/edit?usp=drive_link" target="_blank" rel="noopener">4pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/1eD4aqMQSVyN6KCRiNfWgpY_b5a6amQkqpHJYA55fCes/edit?usp=drive_link" target="_blank" rel="noopener">5pm slides &#x2197;</a></span>'
+    title: "Multiple linear regression"
 
 - week: 3
   topic: |
@@ -99,31 +78,20 @@
 
     _[Lab: Ch 3.6](https://intro-stat-learning.github.io/ISLP/labs/Ch03-linreg-lab.html)_
   mon:
-    date: Oct 12
-    lec: Lec 7
-    title: '<a href="https://drive.google.com/file/d/1p6uveIOwxU_GYTC-PxjBBG4rXhn9kQHh/view?usp=drive_link" target="_blank" rel="noopener">Non-linear features in regression &#x2197;</a>'
-    due:
-      - Quiz 2
-      - Homework 2
-      - name: Group project survey
-        url: https://forms.gle/Yemqx2fNsJJuz9NW9
-    released:
-      - name: Homework 3
-        url: https://docs.google.com/document/d/1tA6wo2YLN3fPR46NzJqocOeQlZWACKVPmaQlDCmz8ZE/edit?usp=sharing
+    date: Jan 18
+    event: "NO CLASS"
+    note: "Martin Luther King Jr. Day"
+    due: [Quiz 2, Homework 2, Project groups survey]
+    section: "No section"
   wed:
-    date: Oct 14
-    lec: Lec 8
-    title: '<a href="https://drive.google.com/file/d/1lcPm4MwPQrroQnkvdKt61VACRSsYjw7r/view?usp=drive_link" target="_blank" rel="noopener">Diagnosing problems in linear regression &#x2197;</a><br>_Project groups assigned (see Canvas)_'
+    date: Jan 20
+    lec: Lec 7
+    title: "Qualitative variables in regression"
   fri:
-    date: Oct 16
-    lec: Lec 9
-    title: '<a href="https://drive.google.com/file/d/1SQFkTiXmSVd2IhwOf5jcsu1pD0V2gXx4/view?usp=drive_link" target="_blank" rel="noopener">Regression neural networks &#x2197;</a>'
-    released:
-      - name: Webclickers Week 1-3
-        url: https://drive.google.com/file/d/1YciknIs4NUkpNXL7tx50u_AEbPZOJJay/view?usp=drive_link
-      - name: Exam 1 Study Sheet + Practice Exam
-        url: https://docs.google.com/document/d/1W85FpKu0bKB877oxZjSUOR4HrYNeqf2XOh3rSr4bmE4/edit?usp=sharing
-    section: 'Week 3/Exam 1 review<br>Project group work<span class="cal-link"><a href="https://docs.google.com/presentation/d/1b7kCJDFFCoz9aZqsme2POEr1_h4Lo98J_1Z0cfLq--w/edit?usp=drive_link" target="_blank" rel="noopener">3pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/1mL0_JDTOZtlGi_VB6_nYSVEgkj3onVjcK5rh9cJObf0/edit?usp=drive_link" target="_blank" rel="noopener">4pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/12QHUWFz7bzrEnTqeHCxU5SEWr_GgdQMfQq1qt3SytuU/edit?usp=drive_link" target="_blank" rel="noopener">5pm slides &#x2197;</a></span>'
+    date: Jan 22
+    lec: Lec 8
+    title: "Non-linear features in regression (interactions, polynomial, log)"
+    note: "Project groups assigned"
 
 - week: 4
   topic: |
@@ -132,102 +100,84 @@
 
     _[Lab: Ch 4.7.1–4.7.2](https://intro-stat-learning.github.io/ISLP/labs/Ch04-classification-lab.html)_
   mon:
-    date: Oct 19
-    event: EXAM 1
+    date: Jan 25
+    lec: Lec 9
+    title: "Diagnosing problems in linear regression"
     due: [Quiz 3, Homework 3]
-    released:
-      - name: Homework 4
-        url: https://docs.google.com/document/d/14XtN-lRT60nek1vek_fmd9FkSeuuFMI14ekQf5aTx3k/edit?usp=sharing
+    section: "Week 2 & 3/Exam 1 review<br>Project group work"
   wed:
-    date: Oct 21
+    date: Jan 27
     lec: Lec 10
-    title: '<a href="https://drive.google.com/file/d/1wB2qK7pXkrV93Yp-CYcvrGSEpeOV4ju8/view?usp=drive_link" target="_blank" rel="noopener">Simple logistic regression &#x2197;</a>'
+    title: "Regression neural networks"
   fri:
-    date: Oct 23
-    lec: Lec 11
-    title: '<a href="https://drive.google.com/file/d/1C_Q46FabYC6ZzDVJksA3mqvtHiEgGtDk/view?usp=drive_link" target="_blank" rel="noopener">Multiple logistic regression &#x2197;</a>'
-    note: Last day to drop without a "W"
-    section: 'Week 4 review<br>Project group work<span class="cal-link"><a href="https://docs.google.com/presentation/d/14jfLfbVtzVUYRJRcLLUrTd3oVbwvVSDFsSBeIGnga90/edit?usp=drive_link" target="_blank" rel="noopener">3pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/1gc-TEzoAOaume3RyxzPWyh3lPsMHrn83-sx-bWijjXY/edit?usp=drive_link" target="_blank" rel="noopener">4pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/1OY7UgrW3Pcb8LSKaICtA5AmAjG7SdeLCbgeXQ6z1WXM/edit?usp=drive_link" target="_blank" rel="noopener">5pm slides &#x2197;</a></span>'
+    date: Jan 29
+    event: "EXAM 1"
+    note: 'Last day to drop without a "W"'
 
 - week: 5
+  month: Feb
   topic: |
     **Classification (cont'd)**
     [Ch 4.3.5, Ch 10.1](https://www.statlearning.com/)
+
     **Resampling**
     [Ch 5.1–5.2](https://www.statlearning.com/)
 
     _[Lab: Ch 5.3](https://intro-stat-learning.github.io/ISLP/labs/Ch05-resample-lab.html)_
   mon:
-    date: Oct 26
-    lec: Lec 12
-    title: '<a href="https://drive.google.com/file/d/15KnxDgT4Fh48C5GbzHz-kd05SFqwMXNr/view?usp=drive_link" target="_blank" rel="noopener">Multinomial logistic regression & classification neural networks &#x2197;</a>'
-    due:
-      - Quiz 4
-      - Homework 4
-      - name: Project Checkpoint 1*
-        url: https://docs.google.com/document/d/1_XTt63Naja7KX1PgO1hTmec33bWs_3SHLDK0Y0sz3ps/edit?tab=t.gxmvwphy06dl
-    released:
-      - name: Homework 5
-        url: https://docs.google.com/document/d/1P0K1e3ELMJpNPMBGIRSiv4NdUsMv9NvUB9owCC_BxJI/edit?usp=sharing
+    date: Feb 1
+    lec: Lec 11
+    title: "Simple logistic regression"
+    due: [Quiz 4, Homework 4, "Project Checkpoint 1**"]
+    section: "Week 4 review<br>Project group work"
   wed:
-    date: Oct 28
-    lec: Lec 13
-    title: '<a href="https://drive.google.com/file/d/1riA1ivsd-NhrhYY6r4cHLNtuXv4v0Lj9/view?usp=drive_link" target="_blank" rel="noopener">Cross-validation &#x2197;</a>'
+    date: Feb 3
+    lec: Lec 12
+    title: "Multiple logistic regression"
   fri:
-    date: Oct 30
-    lec: Lec 14
-    title: '<a href="https://drive.google.com/file/d/1cEAYW9s6YtCHTItXCmfEIGRDjyFFinqw/view?usp=drive_link" target="_blank" rel="noopener">Bootstrap methods &#x2197;</a>'
-    section: 'Week 5 review<br>Project group work<span class="cal-link"><a href="https://docs.google.com/presentation/d/1cyinBDLjfMztd4ZE5EmtO9Rhdw4nQeEEYmB_oS419r0/edit?usp=drive_link" target="_blank" rel="noopener">3pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/1Yo7eFMCyIzIq2nIeyFV4AgDz8awDDqyldu2wxO1WEVU/edit?usp=drive_link" target="_blank" rel="noopener">4pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/1eM4XZmRb1YTKQ_4xD1pysu9WMcfdjxhf7S-nuVrrNfY/edit?usp=drive_link" target="_blank" rel="noopener">5pm slides &#x2197;</a></span>'
+    date: Feb 5
+    lec: Lec 13
+    title: "Multinomial logistic regression & classification neural networks"
 
 - week: 6
-  month: Nov
   topic: |
     **Model selection**
     [Ch 6.1–6.2](https://www.statlearning.com/)
 
     _[Lab: Ch 6.5.1–6.5.2](https://intro-stat-learning.github.io/ISLP/labs/Ch06-varselect-lab.html)_
   mon:
-    date: Nov 2
-    lec: Lec 15
-    title: '<a href="https://drive.google.com/file/d/1AM_MulLVyYvjV3BbeFhf4fjIhpHwyasd/view?usp=drive_link" target="_blank" rel="noopener">Model selection &#x2197;</a>'
+    date: Feb 8
+    lec: Lec 14
+    title: "Cross-validation"
     due: [Quiz 5, Homework 5]
-    released:
-      - name: Homework 6
-        url: https://docs.google.com/document/d/1wXF73lQcTDYCJ0F34w3gxwjuZFFEZxeUV7W0MR-GyU4/edit?usp=sharing
+    section: "Week 5 review<br>Project group work"
   wed:
-    date: Nov 4
-    lec: Lec 16
-    title: '<a href="https://drive.google.com/file/d/1OCeOIXz0idqUdIKowoA5RYIZC1H3LupX/view?usp=drive_link" target="_blank" rel="noopener">Regularization &#x2197;</a>'
-    released:
-      - name: Webclickers Weeks 4-6
-        url: https://drive.google.com/file/d/1jVqwe-ZNhcJ2tIrpm048yo6-BrjFPgSu/view?usp=drive_link
-      - name: Exam 2 Study Sheet + Practice Exam
-        url: https://docs.google.com/document/d/1fq2Qvygby5cI9h50mwIym4D-vMRnafNx7wJCxzIrWjc/edit?usp=sharing
-      - name: Project Checkpoint 2 Guidelines
-        url: https://docs.google.com/document/d/1_XTt63Naja7KX1PgO1hTmec33bWs_3SHLDK0Y0sz3ps/edit?tab=t.o72007odztz
+    date: Feb 10
+    lec: Lec 15
+    title: "Bootstrap methods"
   fri:
-    date: Nov 6
-    lec: Lec 17
-    title: '<a href="https://drive.google.com/file/d/1Eo_FgTzefL7xDIa_frohlOSY3Yue6hcW/view?usp=drive_link" target="_blank" rel="noopener">Predictive modeling workflow &#x2197;</a>'
-    note: Last day to drop with a "W"
-    section: 'Week 6/Exam 2 review<br>Project group work<span class="cal-link"><a href="https://docs.google.com/presentation/d/1WMcMJ1CioAKoUVNiCHPLtTzGUJvuC4F-jPMfam5xSa4/edit?usp=drive_link" target="_blank" rel="noopener">3pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/1uTQcKu0Ar7n_yIPZyZ0DMugkCLLaIoEUFMCN2MIE7SU/edit?usp=drive_link" target="_blank" rel="noopener">4pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/1UPaqfX97qGN4YYfjt0MGlfJ0l6TkwyHUVvulQospp24/edit?usp=drive_link" target="_blank" rel="noopener">5pm slides &#x2197;</a></span>'
+    date: Feb 12
+    lec: Lec 16
+    title: "Model selection"
+    note: 'Last day to drop with a "W"'
 
 - week: 7
   topic: |
     **Exam 2 & Break**
   mon:
-    date: Nov 9
-    event: EXAM 2
+    date: Feb 15
+    event: "NO CLASS"
+    note: "Presidents' Day holiday"
     due: [Quiz 6, Homework 6]
+    section: "No section<br>Project group work"
   wed:
-    date: Nov 11
-    event: "NO CLASS"
-    note: Veterans Day holiday
+    date: Feb 17
+    lec: Lec 17
+    title: "Regularization"
   fri:
-    date: Nov 13
-    event: "NO CLASS"
-    note: Prof. Lai giving talks in NYC
-    section: Project group work
+    date: Feb 19
+    lec: Lec 18
+    title: "Predictive modeling workflow"
 
 - week: 8
   topic: |
@@ -236,95 +186,60 @@
 
     _[Lab: Ch 8.3](https://intro-stat-learning.github.io/ISLP/labs/Ch08-baggboost-lab.html)_
   mon:
-    date: Nov 16
-    lec: Lec 18
-    title: '<a href="https://drive.google.com/file/d/1boUqvFZvQ9IPIjmj0rs_R5j7nVGqXQKw/view?usp=drive_link" target="_blank" rel="noopener">Decision trees &#x2197;</a>'
-    due:
-      - name: Project Checkpoint 2*
-        url: https://docs.google.com/document/d/1_XTt63Naja7KX1PgO1hTmec33bWs_3SHLDK0Y0sz3ps/edit?tab=t.o72007odztz
-    released:
-      - name: Homework 7
-        url: https://docs.google.com/document/d/1jkr2zS2ON5DIzWDU8MkDi6PAGS3zsWLPBv2rDLbpVuQ/edit?usp=sharing
-  wed:
-    date: Nov 18
+    date: Feb 22
     lec: Lec 19
-    title: '<a href="https://drive.google.com/file/d/10oS29-wRwklTnt53v0oyS6WsUdss938f/view?usp=drive_link" target="_blank" rel="noopener">Bagging, random forests, boosting &#x2197;</a>'
-    released:
-      - name: Project Checkpoint 3 Guidelines
-        url: https://docs.google.com/document/d/1_XTt63Naja7KX1PgO1hTmec33bWs_3SHLDK0Y0sz3ps/edit?tab=t.w3dj4tkzbne0
-      - name: Final Oral Exam Guidelines
-        url: https://docs.google.com/document/d/1_XTt63Naja7KX1PgO1hTmec33bWs_3SHLDK0Y0sz3ps/edit?tab=t.qyqbcpxk07kr
-  fri:
-    date: Nov 20
+    title: "Decision trees"
+    due: ["Project Checkpoint 2**"]
+    section: "Week 6 & 7/Exam 2 review<br>Project group work"
+  wed:
+    date: Feb 24
     lec: Lec 20
-    title: '<a href="https://drive.google.com/file/d/1aJ_qOmRqd4eMgqS-O6zghZWtiQhfmSqw/view?usp=sharing" target="_blank" rel="noopener">Modern tree methods (XGBoost, LightGBM) &#x2197;</a>'
-    section: 'Week 8 review<br>Project group work<span class="cal-link"><a href="https://docs.google.com/presentation/d/1tKcfTQSDXqMaInW3xHDYIXr8axFtR_CPO9Xy-RfULQg/edit?usp=drive_link" target="_blank" rel="noopener">3pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/1DvEJ8OD1pesx5MwMSZ5PsRN3ZPVAjIvFADhX5gML1Kk/edit?usp=drive_link" target="_blank" rel="noopener">4pm slides &#x2197;</a></span><span class="cal-link"><a href="https://docs.google.com/presentation/d/1ihwRtmFWoDEfrdjJNAeTPi8mz6hvFQC5T94iSs3Jp8g/edit?usp=drive_link" target="_blank" rel="noopener">5pm slides &#x2197;</a></span>'
+    title: "Bagging, random forests, boosting"
+  fri:
+    date: Feb 26
+    event: "EXAM 2"
 
 - week: 9
+  month: Mar
   topic: |
     **Unsupervised Learning**
     [Ch 12.1–12.2](https://www.statlearning.com/)
 
     _[Lab: Ch 12.5.1](https://intro-stat-learning.github.io/ISLP/labs/Ch12-unsup-lab.html)_
   mon:
-    date: Nov 23
+    date: Mar 1
     lec: Lec 21
-    title: '<a href="https://drive.google.com/file/d/1weqXzwoEsTrVyiomZXXIwGKczxc5xb9N/view?usp=drive_link" target="_blank" rel="noopener">Principal components analysis (PCA) &#x2197;</a>'
+    title: "Modern tree methods (XGBoost, LightGBM, and CatBoost)"
     due: [Quiz 7, Homework 7]
-    released:
-      - name: Homework 8
-        url: https://docs.google.com/document/d/1toHv0VEfw4PB_-ZHQDwBm8-Jz8ZihiV85Dq-6HcA-1A/edit?usp=sharing
+    section: "Week 8 review<br>Project group work"
   wed:
-    date: Nov 25
+    date: Mar 3
     lec: Lec 22
-    title: '<a href="https://drive.google.com/file/d/18BbCMIbasJQ4K0MFsfy1a-9hc88a3Cdp/view?usp=drive_link" target="_blank" rel="noopener">PCA (cont''d) &#x2197;</a>'
-    released:
-      - name: Webclickers Week 8-9
-        url: https://drive.google.com/file/d/1WiU3liI1gSvRW2NfqJXeMt7F19-CPoPt/view?usp=sharing
-      - name: Exam 3 Study Sheet + Practice Exam
-        url: https://docs.google.com/document/d/1Aoz7Kt8yZlFQnfbVMQZou1yRyAUYLlwMsY82gkljhIA/edit?usp=sharing
+    title: "Principal components analysis (PCA)"
   fri:
-    date: Nov 27
-    event: NO CLASS
-    note: Thanksgiving holiday
-    section: No section
+    date: Mar 5
+    lec: Lec 23
+    title: "PCA (cont'd)"
 
 - week: 10
-  month: Dec
   topic: |
     **Unsupervised Learning (cont'd)**
-    [Ch 12.4, Ch 12.5.3–12.5.4](https://www.statlearning.com/)
+    [Ch 12.4](https://www.statlearning.com/)
+
+    _[Lab: Ch 12.5.3–12.5.4](https://intro-stat-learning.github.io/ISLP/labs/Ch12-unsup-lab.html)_
+
     **Exam 3 & Final Project Expo**
   mon:
-    date: Nov 30
-    lec: Lec 23
-    title: '<span style="color: #c0392b; font-weight: 600;">CANCELLED</span>: K-means & hierarchical clustering'
+    date: Mar 8
+    lec: Lec 24
+    title: "K-means & hierarchical clustering - virtual"
     due: [Quiz 8, Homework 8]
+    section: "Exam 3 prep"
   wed:
-    date: Dec 2
-    event: EXAM 3
+    date: Mar 10
+    event: "EXAM 3"
   fri:
-    date: Dec 4
-    event: COURSE PROJECT EXPO
+    date: Mar 12
+    event: "COURSE PROJECT EXPO"
     title: "& course conclusion"
-    due:
-      - name: "Project Checkpoint 3 (Final submission)*"
-        url: https://docs.google.com/document/d/1_XTt63Naja7KX1PgO1hTmec33bWs_3SHLDK0Y0sz3ps/edit?tab=t.w3dj4tkzbne0
-    note: 'Dec 4–7 · <a href="https://docs.google.com/document/d/1_XTt63Naja7KX1PgO1hTmec33bWs_3SHLDK0Y0sz3ps/edit?tab=t.qyqbcpxk07kr" target="_blank" rel="noopener">Project oral exams &#x2197;</a>'
-    section: No section
-
-- week: 11
-  topic: |
-    **Finals week**
-  mon:
-    date: Dec 7
-  wed:
-    date: Dec 9
-    event: ELECTIVE FINAL EXAM
-    title: 9–11am @ COA 130
-    note: For those who did not complete the course project
-    due:
-      - name: Post-course survey
-        url: https://docs.google.com/forms/d/e/1FAIpQLSccs300fCDt41KB7_H6F1AyZdWcf_0-uUraGoIh-5xSrpwc1g/viewform?usp=dialog
-  fri:
-    date: Dec 11
+    due: ["Project Checkpoint 3 (Final submission)**"]

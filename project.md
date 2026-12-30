@@ -5,4 +5,6 @@ nav_order: 5
 description: Group project guidelines
 ---
 
-## [Please find the group project guidelines here](https://docs.google.com/document/d/1_XTt63Naja7KX1PgO1hTmec33bWs_3SHLDK0Y0sz3ps/edit?usp=sharing){:target="_blank"}
+## Group Project
+
+Detailed Winter 2027 group project guidelines will be posted here when available. Check the [course syllabus](https://docs.google.com/document/d/194N7enXS3zydVc6AVtS9nkalrM9g9SWWXHKidQsLEAk/edit?usp=sharing){:target="_blank"} for the project overview and checkpoint dates.

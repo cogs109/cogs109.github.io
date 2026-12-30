@@ -17,7 +17,7 @@
 title: COGS 109
 tagline: Modeling and Data Analysis 📊  
 description: 
-author: Lucy Lai
+author: Brendan Tomoschuk
 baseurl: '' # the subpath of your site, e.g. /blog
 url: 'https://cogs109.github.io' # the base hostname & protocol for your site, e.g. http://example.com
 exclude:
@@ -39,21 +39,17 @@ heading_anchors: true
 permalink: pretty
 aux_links:
   🖼️ Canvas:
-    - 'https://canvas.ucsd.edu/courses/78581'
-  🙋🏻 Piazza:
-    - 'https://piazza.com/class/mu5yx4xo2vt1lq/#'
-  💯 Gradescope:
-    - 'https://www.gradescope.com/courses/1403410/'
+    - 'https://canvas.ucsd.edu/courses/81146'
   🎙️ Podcast:
-    - 'https://podcast.ucsd.edu/watch/fa26/cogs109_001-000-le'
+    - 'https://podcast.ucsd.edu/'
 footer_content:
 
 # Course info shown as badges on the home page
 course_vars:
-  quarter: 'Fall 2026'
-  building: 'COA 130'
-  building_map: 'https://docs.google.com/document/d/1Ta0eN999tTOLpA8rXqW63IGfV8T8yMQqntu4KHDTj1w/edit?usp=sharing'
-  timings: 'MWF 9:00-9:50am'
+  quarter: 'Winter 2027'
+  building: 'Solis 104'
+  building_map: 'https://www.google.com/maps/search/?api=1&query=Solis+Hall+104+UC+San+Diego'
+  timings: 'MWF 2:00-2:50pm'
 
 # Callout styles (.important, .note, ...) used by _includes/notices.html and by
 # `{: .important }` in page markdown. The theme defines these in its own
@@ -82,10 +78,10 @@ callouts:
 # while a one-off like "Project groups survey" can be listed in full to send it
 # somewhere other than where the rest of the `Project` items go.
 submit:
-  default: 'https://canvas.ucsd.edu/courses/78581'
-  Quiz: 'https://canvas.ucsd.edu/courses/78581/quizzes'
-  Homework: 'https://www.gradescope.com/courses/1403410/'
-  Project: 'https://www.gradescope.com/courses/1403410/'
+  default: 'https://canvas.ucsd.edu/courses/81146'
+  Quiz: 'https://canvas.ucsd.edu/courses/81146/quizzes'
+  Homework: 'https://canvas.ucsd.edu/courses/81146'
+  Project: 'https://canvas.ucsd.edu/courses/81146'
 
 # Collections for website data
 collections:
