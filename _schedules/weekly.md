@@ -47,39 +47,11 @@ rhythm:
         text: Quiz + homework due
         kind: due
 
-  - component: Course project
-    note: Group submission
-    cells:
-      Monday:
-        text: "Checkpoint 1 · Feb 1<br>Checkpoint 2 · Feb 22"
-        kind: due
-      Friday:
-        text: "Checkpoint 3 · Mar 12<br>Course Project Expo"
-        note: "Final submission<br>Oral exams TBD"
-        kind: due
-
-  - component: In-class exams
-    note: During lecture · 2–2:50pm
-    cells:
-      Wednesday:
-        text: "Exam 3 · Mar 10"
-        kind: exam
-      Friday:
-        text: "Exam 1 · Jan 29<br>Exam 2 · Feb 26"
-        kind: exam
-
   - component: Office hours
     group: hours
     cells:
       Monday:
         text: "Office hours TBD"
         kind: hours
-        span: 5
-
-  - component: Other
-    cells:
-      Monday:
-        text: Readings, study for exams, work on the group project
-        kind: work
         span: 5
 ---
